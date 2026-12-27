@@ -1,6 +1,6 @@
 cask "designer" do
-  version "0.1.3"
-  sha256 "8256c5436623add89b15a8c0554ff11c9fac62301504c7c5df92ea1335dffc7f"
+  version "0.1.4"
+  sha256 "65be84af1a40b8ae748869d1a70d75d534116bdfd8292c8597c86284541890fe"
 
   url "https://github.com/fayazara/Designer/releases/download/v#{version}/Designer.dmg"
   name "Designer"
