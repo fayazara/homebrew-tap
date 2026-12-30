@@ -1,6 +1,6 @@
 cask "designer" do
-  version "0.1.4"
-  sha256 "65be84af1a40b8ae748869d1a70d75d534116bdfd8292c8597c86284541890fe"
+  version "0.2.0"
+  sha256 "86deab8c831a9a4695cb54dd9d72981a38333b0b2a0fa1d08e859d400fb88199"
 
   url "https://github.com/fayazara/Designer/releases/download/v#{version}/Designer.dmg"
   name "Designer"
@@ -12,6 +12,7 @@ cask "designer" do
   depends_on macos: ">= :tahoe"
 
   app "Designer.app"
+  binary "#{appdir}/Designer.app/Contents/Resources/designer"
 
   zap trash: [
     "~/Library/Containers/com.fayazahmed.Designer",
